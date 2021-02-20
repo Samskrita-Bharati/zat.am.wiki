@@ -5,7 +5,9 @@ Welcome to the zat.am wiki page!
 ## Steps 
 
 1. Login to the Domain provider, In our case it is 'name.am'.
+
 2. Write the code of the webpage that you want to make it live.
+
 3. Open the GitHub and clone the zat.am repository to the Local machine.
 4. copy all files and folder to the git repo we have just cloned into our machine.
 5. Use Git CLI or Git GUI to add and push the git repo change we have just made.
