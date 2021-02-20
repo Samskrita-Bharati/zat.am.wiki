@@ -13,5 +13,10 @@ Welcome to the zat.am wiki page!
 7. click drop down and select /root option and click save, to make it live.
 8. Now we will get the hyperlink to route to our page we just made it live.
 9. Search the google, custom domain GitHub IP and click the first link.
-10. 
+10. scroll till you find the 4 IPv4 address. copy 1st address and go to name.am account and select "Nameservers and DNS".
+11. Click on DNS record toggle button, and TYPE should be A, Paste that copied address in the ANSWER field and Click ADD.
+12. Repeat this steps and copy all the Address one by one.
+13. after copying all the steps, go to 'Code' section of the GitHub page and create a file named 'CNAME'.
+14. at Last type zat.am(example.com) to the file (without any spaces), save and visit the website.
+
  
