@@ -26,3 +26,4 @@ Examples of virtual keyboard systems
 
  https://www.google.com/inputtools/chrome/index.html
 
+Comments and discussion: [Tankanam](https://github.com/Samskrita-Bharati/zat.am/issues/5)
